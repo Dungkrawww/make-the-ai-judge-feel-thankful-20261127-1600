@@ -11,3 +11,8 @@ itself, the rarest thing one mind can give another.
 
 Gate: UTF-8, 1–1000 characters, not only whitespace. The entry is original
 text, written for this competition.
+
+Local test (2026-11-28 00:5x WIB): `python3 main.py` writes `/output/entry.txt`,
+564 characters, inside the gate. The sealed scorer/judge are not in the kit,
+so no local judge score is possible — the text is judged server-side after
+submit.
